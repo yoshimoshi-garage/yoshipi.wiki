@@ -10,4 +10,4 @@ Use Pi Imager to write the OS.
 
 First, make sure you have your DE card inserted and mounted in the OS and then run Raspberry Pi Imager
 
-![](/Docs/Assets/pi-imager-01.png)
+![](https://raw.githubusercontent.com/yoshimoshi-garage/yoshipi/main/Docs/Assets/pi-imager-01.png)
